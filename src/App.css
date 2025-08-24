@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@theme {
+  --font-openS: "Open Sans", sans-serif; 
+/* background */
+  --color-headerM: #692f86;
+/* background */
+/* menuhover */
+  --color-hoverM: #e9bad5;
+/* menuhover */
+/* about */
+  --color-aboutback: #A078B4  ;
+/* about */
+/* about */
+  --color-aboutP: rgba(255,255,255,.5) ;
+/* about */
+/* boxS */
+  --shadow-box: -7px 12px 11px 0px rgba(233,186,213,1); 
+  --shadow-box2: 1px 1px 7px #692f86; 
+/* boxS */
+
+/* icon */
+  --color-boots:#7309F5 ;
+  --color-jqery:#1E6FAA ;
+  --color-tailw:#58C9FA ;
+  --color-java:#EFD81D ;
+  --color-react:#5ED3F3 ;
+  --color-node:#7EC727 ;
+  --color-CSS:#2862E9 ;
+  --color-html:#E96228 ;
+  --color-api:#800199 ;
+  --color-vs:#24AAED ;
+  --color-ter:#F77B7B ;
+  --color-redux:#754ABA ;
+  --color-git:#E84E31 ;
+  --color-antd:#26C0F6 ;
+  --color-trello:#207AF1 ;
+  --color-netli:#33ABB5 ;
+  --color-npm:#C53635 ;
+  --color-web:#8ACEF2 ;
+  --color-daisy:#F7CD22 ;
+  --color-PH:#96C9F7 ;
+  --color-link:#0A66C2 ;
+  --color-face:#0866FF ;
+  --color-inst:#D73E99 ;
+  --color-what:#42C152 ;
+/* icon */
+
+}
+
+
+
+/* box-shadow: -7px 12px 11px 0px rgba(233,186,213,0.78);
+-webkit-box-shadow: -7px 12px 11px 0px rgba(233,186,213,0.78);
+-moz-box-shadow: -7px 12px 11px 0px rgba(233,186,213,0.78); */
